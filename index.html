@@ -3,44 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBF9F4">
 <title>Rizq privacy policy</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
-:root{color-scheme:light dark}
-body{font:17px/1.6 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem}
-h1{line-height:1.2;margin-bottom:.25rem}h2{margin-top:2.25rem;line-height:1.3}
-.table{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}
-th,td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid #8886}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-display:swap;src:url('fonts/PlusJakartaSans-Regular.ttf') format('truetype')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:600;font-display:swap;src:url('fonts/PlusJakartaSans-SemiBold.ttf') format('truetype')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url('fonts/PlusJakartaSans-Bold.ttf') format('truetype')}
+:root{color-scheme:light;--background:#FBF9F4;--surface-container-lowest:#FFFFFF;--surface-container-low:#F5F3EE;--surface-container-highest:#E4E2DD;--on-surface:#1B1C19;--on-surface-variant:#3F4945;--primary:#004234;--primary-container:#0F5B4A;--on-primary:#FFFFFF;--primary-fixed:#ABF0DA;--secondary:#99492A;--secondary-fixed-dim:#F2C6B0;--surface-bright:#FDFCF9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--background);color:var(--on-surface);font:400 1rem/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2rem 1rem 3rem;display:grid;gap:1rem}
+header{display:flex;align-items:center;gap:1rem;padding:0 .25rem .5rem}
+.logo{width:4rem;height:4rem;flex:none}
+h1{margin:0;color:var(--primary);font-size:1.75rem;line-height:1.2;font-weight:700;text-wrap:balance}
+header p{margin:.25rem 0 0;color:var(--on-surface-variant);font-size:.875rem}
+section{background:var(--surface-container-low);border-radius:1rem;padding:1.25rem}
+h2{margin:0 0 .5rem;color:var(--primary);font-size:1.125rem;line-height:1.35;font-weight:700}
+p{margin:0;color:var(--on-surface-variant)}p+p,table+p,p+table{margin-top:.75rem}
+ul{margin:0;padding-left:1.2rem;display:grid;gap:.375rem}
+a{color:var(--primary);font-weight:600;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.short{background:var(--primary-container);color:var(--on-primary)}
+.short h2{color:var(--on-primary)}.short li::marker{color:var(--secondary-fixed-dim)}
+table{width:100%;border-collapse:collapse;font-size:.9375rem;line-height:1.5}
+th{text-align:left;color:var(--secondary);font-size:.8125rem;font-weight:600;padding:0 1rem .5rem 0}
+td{vertical-align:top;padding:.75rem 1rem .75rem 0;border-top:1px solid var(--surface-container-highest);color:var(--on-surface-variant)}
+td:first-child{color:var(--on-surface);font-weight:600;width:30%}
+td:last-child,th:last-child{padding-right:0}
+@media(max-width:40rem){
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table,tbody{display:block}
+tr{display:block;background:var(--surface-container-lowest);border-radius:.75rem;padding:.875rem 1rem}
+tr+tr{margin-top:.5rem}
+td,td:first-child{display:block;width:auto;border:0;padding:0}
+td+td{margin-top:.5rem}
+td+td::before{content:attr(data-label);display:block;color:var(--secondary);font-size:.8125rem;font-weight:600}
+}
 </style>
 </head>
 <body>
 <main>
+<header>
+<svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#0F5B4A"/><path d="M50 18 C32 18 18 32 18 50 C18 68 32 82 50 82 C61 82 70.5 76.5 76 68 C64 68 53 58 53 45 C53 34 59.5 24.5 69 20 C63.5 18.7 57 18 50 18 Z" fill="#F2C6B0" opacity=".95"/><circle cx="68" cy="38" r="5" fill="#FDFCF9"/><path d="M50 42 L52 47 L57 47.5 L53 51 L54.5 56 L50 53 L45.5 56 L47 51 L43 47.5 L48 47 Z" fill="#FDFCF9" opacity=".9"/></svg>
+<div>
 <h1>Rizq privacy policy</h1>
 <p>For the Rizq app on Android. Last updated: 26 December 2026.</p>
+</div>
+</header>
+<section id="in-short" class="short">
 <h2>In short</h2>
 <ul><li>Rizq is free. It has no ads, no account and no server of its own.</li><li>Your prayers, fasts and other records are stored on your phone. Rizq never sends them anywhere.</li><li>A few features need the internet. Each one is listed below, with what it sends.</li><li>Rizq does not sell your data.</li></ul>
+</section>
+<section id="your-records">
 <h2>Your records</h2>
 <p>Everything you log, and your settings, are stored only on your phone. They leave it only when you make a backup file, export a report or share a card yourself. You choose where that file goes, and the app you send it to has its own privacy rules.</p>
+</section>
+<section id="location">
 <h2>Location</h2>
 <p>Rizq uses your location to calculate prayer times and the qibla direction. This is optional: you can choose a city by hand.</p>
 <p>Your last location is stored on your phone. It is not in backup files or crash reports. The next section says when a part of it is sent.</p>
+</section>
+<section id="what-is-sent-over-the-internet">
 <h2>What is sent over the internet</h2>
 <p>As with any internet connection, each of these services sees your internet address (IP address).</p>
-<div class="table"><table><thead><tr><th scope="col">When</th><th scope="col">Who receives it</th><th scope="col">What is sent</th></tr></thead><tbody><tr><td>Prayer times in Indonesia</td><td>myQuran (api.myquran.com)</td><td>The code of your city or regency, and the month</td></tr><tr><td>City name and worldwide city search</td><td>The map service of your phone (Google on most Android phones)</td><td>Your coordinates, or the city name you type</td></tr><tr><td>You open a map</td><td>OpenStreetMap (tile.openstreetmap.org)</td><td>Which map pictures you look at, and the app version</td></tr><tr><td>Checking for app updates</td><td>Expo (expo.dev)</td><td>The app version, the platform and a random number made for this installation</td></tr><tr><td>An error happens, and crash reports are on</td><td>Sentry (sentry.io)</td><td>See the next section</td></tr></tbody></table></div>
+<table><thead><tr><th scope="col">When</th><th scope="col">Who receives it</th><th scope="col">What is sent</th></tr></thead><tbody><tr><td data-label="When">Prayer times in Indonesia</td><td data-label="Who receives it">myQuran (api.myquran.com)</td><td data-label="What is sent">The code of your city or regency, and the month</td></tr><tr><td data-label="When">City name and worldwide city search</td><td data-label="Who receives it">The map service of your phone (Google on most Android phones)</td><td data-label="What is sent">Your coordinates, or the city name you type</td></tr><tr><td data-label="When">You open a map</td><td data-label="Who receives it">OpenStreetMap (tile.openstreetmap.org)</td><td data-label="What is sent">Which map pictures you look at, and the app version</td></tr><tr><td data-label="When">Checking for app updates</td><td data-label="Who receives it">Expo (expo.dev)</td><td data-label="What is sent">The app version, the platform and a random number made for this installation</td></tr><tr><td data-label="When">An error happens, and crash reports are on</td><td data-label="Who receives it">Sentry (sentry.io)</td><td data-label="What is sent">See the next section</td></tr></tbody></table>
 <p>Outside Indonesia, prayer times are calculated on your phone.</p>
+</section>
+<section id="crash-reports">
 <h2>Crash reports</h2>
 <p>Crash reports help to fix errors. When an error happens, Rizq sends a report to Sentry, a crash report service. This is on when you install Rizq. You can switch it off in Settings, and nothing more is sent after that.</p>
 <p>A report holds the error, the app version, the phone model, the Android version and a random number made for this installation. Reports do not hold your worship records, your location or your name.</p>
 <p>Sentry deletes reports after 90 days at most.</p>
+</section>
+<section id="sensors">
 <h2>Sensors</h2>
 <p>The compass and the rakat counter use the sensors of your phone. Their readings are used at that moment. They are not sent.</p>
+</section>
+<section id="keeping-and-deleting-your-data">
 <h2>Keeping and deleting your data</h2>
 <p>Your data stays on your phone until you delete it. Uninstalling Rizq, or clearing its data in the Android settings, deletes everything in the app. Backup files and reports you saved elsewhere stay there until you delete them.</p>
+</section>
+<section id="how-your-data-is-protected">
 <h2>How your data is protected</h2>
 <p>The app keeps its data in its own private storage, which other apps cannot read, and it is left out of Android's automatic cloud backup. Everything sent over the internet uses an encrypted connection (HTTPS). Backup files are not encrypted and hold your records, so keep them in a safe place.</p>
+</section>
+<section id="changes-to-this-policy">
 <h2>Changes to this policy</h2>
 <p>When this policy changes, the new version appears on this page with its date.</p>
+</section>
+<section id="contact">
 <h2>Contact</h2>
 <p>Rizq is made by Adnin Rifandi Sutanto Putra. Questions about privacy: <a href="mailto:adninsijawa.office@gmail.com">adninsijawa.office@gmail.com</a></p>
+</section>
 </main>
 </body>
 </html>
